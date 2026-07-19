@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>build 101 — hackathon · montevideo</title>
+  <meta name="description" content="build 101: 48 horas, un producto, un demo. hackathon en montevideo. builders wanted.">
+
+  <!--
+    ══════════════════════════════════════════════════════
+    PLACEHOLDERS PENDIENTES — buscá estos textos y reemplazá:
+      [fecha]      → fecha del evento (ej: 12–14 sep 2026)
+      [venue]      → lugar/dirección en montevideo
+      [cupos]      → cantidad de cupos (ej: 60)
+      [deadline]   → fecha límite de inscripción
+      [premios]    → qué gana el equipo ganador
+      [contacto]   → email o instagram del evento
+    la agenda (sección 02) también es aproximada: ajustala.
+    ══════════════════════════════════════════════════════
+  -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23000'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='28' font-weight='600' fill='%23fff' text-anchor='middle'%3Eb_%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // aplica el tema antes del primer paint para evitar flash
+    document.documentElement.dataset.theme =
+      localStorage.getItem("theme") ||
+      (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  </script>
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- hero -->
+    <header class="hero">
+      <div class="hero-top">
+        <span class="wordmark">build 101</span>
+        <div class="hero-top-right">
+          <span class="muted">batch 001 — montevideo</span>
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="cambiar tema">
+            <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg>
+          </button>
+        </div>
+      </div>
+      <div class="hero-main">
+        <h1>48 hours.<br>one product.<br>one demo.</h1>
+        <p class="hero-sub">[fecha] · [venue], montevideo · cupos limitados</p>
+        <a class="btn btn-solid" href="#inscripcion">apply</a>
+      </div>
+      <div class="hero-bottom muted">
+        <span>build.</span><span>ship.</span><span>repeat.</span>
+      </div>
+    </header>
+
+    <!-- 01 qué es -->
+    <section class="section">
+      <div class="section-head">
+        <h2>01 — qué es</h2>
+        <span class="muted">less slides. more shipping.</span>
+      </div>
+      <p class="lead">
+        build 101 es donde builders jóvenes se juntan a convertir ideas en
+        productos reales. 48 horas para construir, iterar y demostrar algo
+        que funcione frente a usuarios de verdad.
+      </p>
+      <p class="lead muted">
+        ideas are cheap. execution wins.
+      </p>
+    </section>
+
+    <!-- 02 formato -->
+    <section class="section">
+      <div class="section-head">
+        <h2>02 — formato</h2>
+        <span class="muted">tipografía + espacio. y código.</span>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          <span class="card-value">48 horas</span>
+          <span class="card-label muted">de viernes a domingo, non-stop</span>
+        </div>
+        <div class="card">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+          <span class="card-value">[cupos] builders</span>
+          <span class="card-label muted">equipos de 2 a 4, se pueden armar ahí</span>
+        </div>
+        <div class="card">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+          <span class="card-value">un producto</span>
+          <span class="card-label muted">mvp funcionando, no un pitch deck</span>
+        </div>
+        <div class="card">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"></path><path d="M22 2l-7 20-4-9-9-4 20-7z"></path></svg>
+          <span class="card-value">un demo</span>
+          <span class="card-label muted">domingo en vivo. [premios] para el mejor.</span>
+        </div>
+      </div>
+
+      <div class="agenda">
+        <h3>agenda</h3>
+        <div class="agenda-row"><span class="muted">viernes 19:00</span><span>kickoff, armado de equipos, empieza el reloj</span></div>
+        <div class="agenda-row"><span class="muted">sábado</span><span>build day. mentores dando vueltas, feedback on demand</span></div>
+        <div class="agenda-row"><span class="muted">domingo 17:00</span><span>code freeze</span></div>
+        <div class="agenda-row"><span class="muted">domingo 18:00</span><span>demos en vivo + ganadores</span></div>
+      </div>
+    </section>
+
+    <!-- 03 inscripción -->
+    <section class="section" id="inscripcion">
+      <div class="section-head">
+        <h2>03 — inscripción</h2>
+        <span class="muted">deadline: [deadline]</span>
+      </div>
+
+      <form id="apply-form" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="nombre">nombre</label>
+            <input type="text" id="nombre" name="nombre" required autocomplete="name" placeholder="ada lovelace">
+            <span class="field-error" data-error-for="nombre">poné tu nombre</span>
+          </div>
+          <div class="field">
+            <label for="email">email</label>
+            <input type="email" id="email" name="email" required autocomplete="email" placeholder="ada@mail.com">
+            <span class="field-error" data-error-for="email">ese email no parece válido</span>
+          </div>
+          <div class="field">
+            <label for="rol">rol</label>
+            <select id="rol" name="rol" required>
+              <option value="" selected disabled>elegí uno</option>
+              <option value="dev">dev</option>
+              <option value="diseño">diseño</option>
+              <option value="producto">producto</option>
+              <option value="otro">otro</option>
+            </select>
+            <span class="field-error" data-error-for="rol">elegí un rol</span>
+          </div>
+          <div class="field">
+            <label for="link">portfolio / github <span class="muted">(opcional)</span></label>
+            <input type="url" id="link" name="link" autocomplete="url" placeholder="https://github.com/ada">
+            <span class="field-error" data-error-for="link">tiene que ser un link (https://...)</span>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-solid" id="submit-btn">apply</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </section>
+
+    <!-- footer -->
+    <footer class="footer">
+      <span class="wordmark-sm">build 101</span>
+      <span class="muted">less talking. more building.</span>
+      <a class="muted" href="mailto:[contacto]">[contacto]</a>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
